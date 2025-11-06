@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teemane Building - Dr. KENNETH KAUNDA DISTRICT</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1400&q=80') no-repeat center center fixed;
+            background-size: cover;
+            color: #333;
+        }
+
+        header {
+            background-color: rgba(0, 51, 102, 0.9);
+            color: white;
+            text-align: center;
+            padding: 30px 10px;
+        }
+
+        nav {
+            background-color: #003366;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 15px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .content {
+            background-color: rgba(255, 255, 255, 0.9);
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 900px;
+        }
+
+        h2 {
+            color: #1d6600;
+        }
+
+        button {
+            background-color: #52cc00;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 15px auto;
+            display: block;
+        }
+
+        button:hover {
+            background-color: #990000;
+        }
+
+        #policySection {
+            display: none;
+        }
+
+        input[type="text"] {
+            display: block;
+            margin: 25px auto;
+            padding: 10px;
+            width: 80%;
+            max-width: 500px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        footer {
+            background-color: rgba(0, 51, 102, 0.9);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .vision {
+            background-color: rgba(240, 248, 255, 0.9);
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .vision h3 {
+            color: #003366;
+        }
+
+        .social-links a {
+            color: #003366;
+            text-decoration: none;
+            margin: 0 8px;
+            font-size: 18px;
+        }
+
+        .social-links a:hover {
+            color: #0066cc;
+        }
+
+        .fa-facebook { color: #1877F2; }
+        .fa-youtube { color: #FF0000; }
+
+        .banner {
+            width: 100%;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 15px;
+        }
+
+        .banner-img {
+            width: 95%;
+            max-width: 1000px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header without logo -->
+    <header>
+        <h1>TEEMANE BUILDING - Dr. KENNETH KAUNDA DISTRICT</h1>
+        <p><b>North West Department of Education</b></p>
+    </header>
+
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#history">History</a>
+        <a href="#vision">Vision & Mission</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button><b>Welcome to Teemane Building</b></button>
+
+    <div class="content" id="about">
+        <h2>About</h2>
+        <p>The Teemane Building serves as the headquarters for the Dr. KK Division of the Department of Education. It houses various administrative units, supporting schools across the district in ensuring quality teaching and learning.</p>
+    </div>
+
+    <div class="content" id="history">
+        <h2>History</h2>
+        <p>The Teemane Building has long been a cornerstone of the education sector in the JB Marks Local Municipality. Its name, meaning “diamond,” symbolizes excellence, growth, and the brilliance of education that shapes the future of learners in the North West Province.</p>
+    </div>
+
+    <div class="content vision" id="vision">
+        <h3>Vision</h3>
+        <p>To ensure quality education for all learners in the Dr. KK District through innovation, collaboration, and accountability.</p>
+
+        <h3>Mission</h3>
+        <p>We aim to provide an enabling environment for effective teaching and learning by empowering educators, supporting schools, and engaging communities to achieve excellence in education.</p>
+
+        <h3>Values</h3>
+        <ul>
+            <li>Integrity</li>
+            <li>Accountability</li>
+            <li>Innovation</li>
+            <li>Excellence</li>
+            <li>Teamwork</li>
+        </ul>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Search..." onkeyup="searchSite()">
+
+    <div class="content">Public Services</div>
+    <div class="content">Government Policies</div>
+    <div class="content">Teemane Staff Members</div>
+    <div class="content">Intern Portfolios</div>
+
+    <button onclick="togglePolicies()">View Government Policies</button>
+
+    <div class="content" id="policySection">
+        <h2>Government Policies</h2>
+        <p>Here are the latest policies on education, health, and finance that guide decision-making across the Dr. KK District. Stay informed on national frameworks and local directives to improve service delivery and school governance.</p>
+    </div>
+
+    <div class="content" id="contact">
+        <h2>Contact</h2>
+        <p><b>Address:</b> Teemane Building, 08 Oliver Tambo Street, Potchefstroom</p>
+        <p><b>Email:</b> <a href="mailto:Mbolotina@nwpg.gov.za">VMAHLABA@nwpg.gov.za</a></p>
+
+        <p class="social-links"><b>Follow us on:</b> 
+            <a href="https://www.facebook.com/share/1DQmoJBY3J/?mibextid=wwXIfr" target="_blank">
+                <i class="fab fa-facebook"></i> Facebook
+            </a> | 
+            <a href="https://youtu.be/hUokKm5jEpk?si=" target="_blank">
+                <i class="fab fa-youtube"></i> YouTube
+            </a>
+        </p>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Teemane Building - Dr. KK Division. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function togglePolicies() {
+            const section = document.getElementById("policySection");
+            section.style.display = (section.style.display === "block") ? "none" : "block";
+        }
+
+        function searchSite() {
+            const input = document.getElementById("searchInput").value.toLowerCase();
+            const contents = document.querySelectorAll(".content");
+            contents.forEach(c => {
+                c.style.display = c.textContent.toLowerCase().includes(input) ? "block" : "none";
+            });
+        }
+    </script>
+</body>
+</html>
